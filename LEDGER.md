@@ -30,3 +30,7 @@ Append-only record of decisions and facts for this project.
 ## 2026-12-28 (formatting)
 
 - Corrected stray escape characters in the changelog line for the submission draft.
+
+## 2026-12-28 (visibility)
+
+- Repository made public, as the contest requires a public code repository. Checked while signed out: the GitHub page returns HTTP 200.

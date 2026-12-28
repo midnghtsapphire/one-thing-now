@@ -9,3 +9,4 @@ All notable changes to this project are recorded here.
 - Added optional email-and-password sign-in through the Amplify backend client, guest mode that stores steps in the browser, and moving guest steps into an account.
 - Added unit tests for the splitter, README, MIT LICENSE, LEDGER, and Library notes.
 - Added the submission draft (article, demo video script, checklist) as `Library/submission-draft.md`.
+- Made the repository public, as the contest requires a public code repository.
