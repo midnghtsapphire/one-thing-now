@@ -26,3 +26,7 @@ Append-only record of decisions and facts for this project.
 | --- | --- | --- |
 | Submission draft | Article draft about 800 words, demo video script about 2:30, checklist | \`Library/submission-draft.md\` |
 | Recommended category | #daily-life-enhancement | Contest categories |
+
+## 2026-12-28 (formatting)
+
+- Corrected stray escape characters in the changelog line for the submission draft.
