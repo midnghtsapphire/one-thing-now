@@ -19,3 +19,10 @@ Append-only record of decisions and facts for this project.
 ## Superseded — do not use
 
 - None.
+
+## 2026-12-28 (later)
+
+| Item | Value | Source |
+| --- | --- | --- |
+| Submission draft | Article draft about 800 words, demo video script about 2:30, checklist | \`Library/submission-draft.md\` |
+| Recommended category | #daily-life-enhancement | Contest categories |

@@ -8,3 +8,4 @@ All notable changes to this project are recorded here.
 - Added the Amplify backend migration for `otn_steps` and `otn_prefs` with row level security so each signed-in person sees only their own rows.
 - Added optional email-and-password sign-in through the Amplify backend client, guest mode that stores steps in the browser, and moving guest steps into an account.
 - Added unit tests for the splitter, README, MIT LICENSE, LEDGER, and Library notes.
+- Added the submission draft (article, demo video script, checklist) as \`Library/submission-draft.md\`.
