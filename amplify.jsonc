@@ -1,0 +1,22 @@
+{
+  // One Thing Now - AWS Amplify (Gen 3) app settings.
+  "name": "one-thing-now",
+  "spa_fallback": "/index.html",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "backend": {
+    "auth": {
+      "appName": "One Thing Now",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
