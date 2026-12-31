@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:04,563
+Hi, I'm Audrey Evans, and
+this is One Thing Now,
+
+2
+00:00:04,563 --> 00:00:08,856
+my entry for the AWS Amplify
+Your Ideas Competition.
+
+3
+00:00:09,656 --> 00:00:14,673
+When your head is full of tasks,
+the whole pile can feel impossible,
+
+4
+00:00:14,673 --> 00:00:17,992
+especially for ADHD and
+neurodivergent minds.
+
+5
+00:00:17,992 --> 00:00:22,640
+One Thing Now takes the pile and
+shows you just one small step.
+
+6
+00:00:23,440 --> 00:00:27,897
+I paste my brain dump. The app
+splits it into small steps,
+
+7
+00:00:27,897 --> 00:00:33,352
+even when two tasks are joined by
+and, and gives each one a rough time.
+
+8
+00:00:34,152 --> 00:00:37,416
+I can fix any step before adding it.
+
+9
+00:00:38,216 --> 00:00:42,210
+Now I see only one thing.
+If it still feels too big,
+
+10
+00:00:42,210 --> 00:00:45,512
+Make it smaller gives
+me a tiny first move,
+
+11
+00:00:45,512 --> 00:00:47,816
+like finding the phone number.
+
+12
+00:00:48,616 --> 00:00:53,229
+Done moves me on, and the
+counter says every step counts.
+
+13
+00:00:53,229 --> 00:00:56,224
+Not now just moves a step to the end.
+
+14
+00:00:57,024 --> 00:01:01,400
+Display settings let me choose
+bigger text, high contrast,
+
+15
+00:01:01,400 --> 00:01:05,626
+wider spacing, and focus mode.
+It works with a keyboard,
+
+16
+00:01:05,626 --> 00:01:08,040
+a screen reader, and on a phone.
+
+17
+00:01:08,840 --> 00:01:14,257
+With an optional account, steps are
+saved in the AWS Amplify backend,
+
+18
+00:01:14,257 --> 00:01:18,732
+and row level security keeps
+each person's steps private.
+
+19
+00:01:18,732 --> 00:01:25,640
+One Thing Now is built on AWS Amplify with
+the Amplify skill from the AWS Agent Toolkit.
+
+20
+00:01:26,440 --> 00:01:31,946
+One Thing Now: dump it all out,
+and see only the next small step.
+
+21
+00:01:31,946 --> 00:01:33,640
+Thanks for watching.

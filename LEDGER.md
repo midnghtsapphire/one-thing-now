@@ -34,3 +34,13 @@ Append-only record of decisions and facts for this project.
 ## 2026-12-28 (visibility)
 
 - Repository made public, as the contest requires a public code repository. Checked while signed out: the GitHub page returns HTTP 200.
+
+## 2026-12-30
+
+| Item | Value | Source |
+| --- | --- | --- |
+| AWS credentials check | No AWS credentials available: `aws sts get-caller-identity` returned "No AWS credentials found" through the AWS API connector, and the AWS CLI returned "Unable to locate credentials". Production deploy not done; no live URL yet. Credentials are to be supplied through the Secret bot. | Check on 2026-12-30 |
+| Demo video | 1:35, 1920x1080, narrated with burned-in high-contrast captions; says "AWS Amplify Your Ideas Competition" in the opening line and shows it on the title and end cards. Recorded from the local production build in guest mode, because the app is not deployed. Not uploaded yet. | Local recording, 2026-12-30 |
+| YouTube description | Starts with #AWSAmplifyCompetition | `Library/youtube-description.txt` |
+| Polished article | About 950 words; Audrey's personal "aha" moment left as a marked spot, not invented | `Library/submission-article-polished.md` |
+| Still needed to submit | AWS credentials for the production deploy, YouTube upload of the demo, builder.aws.com sign-in to publish the article, join the hackathon and submit | Contest rules |

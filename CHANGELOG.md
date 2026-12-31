@@ -10,3 +10,9 @@ All notable changes to this project are recorded here.
 - Added unit tests for the splitter, README, MIT LICENSE, LEDGER, and Library notes.
 - Added the submission draft (article, demo video script, checklist) as `Library/submission-draft.md`.
 - Made the repository public, as the contest requires a public code repository.
+
+## 2026-12-30
+
+- Added a polished Builder Center article draft as `Library/submission-article-polished.md`, with a clearly marked spot for Audrey's personal "aha" moment and placeholders for the live app URL and video URL.
+- Added the YouTube description, starting with #AWSAmplifyCompetition, as `Library/youtube-description.txt`, and the demo video captions as `Library/demo-video-captions.srt`.
+- Recorded a 1 minute 35 second demo video with narration and burned-in captions (kept outside the repository).

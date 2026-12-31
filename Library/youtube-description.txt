@@ -1,0 +1,17 @@
+#AWSAmplifyCompetition
+
+One Thing Now: dump it all out, and see only the next small step.
+
+One Thing Now is a calm, accessible brain-dump planner for ADHD and neurodivergent minds, and for anyone who freezes when the to-do list gets too long. Paste everything on your mind, and it breaks the pile into small steps and shows you just one at a time, with "Make it smaller" when a step still feels too big and "Not now" to move a step to the end. Display settings offer larger text, high contrast, wide spacing, reduced motion and focus mode, and the app works with a keyboard, a screen reader and on a phone.
+
+Built on the new AWS Amplify (Gen 3) with the Amplify skill from the AWS Agent Toolkit: Amplify Hosting, a managed Postgres backend, optional email sign-in, and row level security so each person's steps stay private.
+
+This is my entry for the AWS Amplify Your Ideas Competition.
+
+Live app: [add production URL after deploy]
+Code (MIT license): https://github.com/midnghtsapphire/one-thing-now
+Contest: https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae
+
+Category: #daily-life-enhancement
+
+One Thing Now is a planning aid, not medical advice.
