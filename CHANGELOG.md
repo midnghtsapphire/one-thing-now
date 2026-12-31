@@ -16,3 +16,8 @@ All notable changes to this project are recorded here.
 - Added a polished Builder Center article draft as `Library/submission-article-polished.md`, with a clearly marked spot for Audrey's personal "aha" moment and placeholders for the live app URL and video URL.
 - Added the YouTube description, starting with #AWSAmplifyCompetition, as `Library/youtube-description.txt`, and the demo video captions as `Library/demo-video-captions.srt`.
 - Recorded a 1 minute 35 second demo video with narration and burned-in captions (kept outside the repository).
+
+## 2026-12-30 (production deployment)
+
+- Deployed the app to AWS Amplify (Gen 3) production in us-east-2 at https://one-thing-now.amplify.app, using direct source upload.
+- Added the live URL to the README and submission documents, and added the current article as `Library/submission-article-live.md`. Earlier drafts are kept as history.

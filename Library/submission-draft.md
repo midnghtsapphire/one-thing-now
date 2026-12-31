@@ -120,3 +120,12 @@ No copyrighted music. Do not show other companies' logos.
 - [ ] Demo video recorded, uploaded publicly, description starts with #AWSAmplifyCompetition
 - [ ] Article published on Builder Center (needs Audrey's builder.aws.com sign-in), with category tag #daily-life-enhancement
 - [ ] Joined the hackathon on Builder Center and submitted the project before Jan 15, 2027, 11:59 PM PT
+
+---
+
+## Update: December 30, 2026
+
+The app is deployed to production and has not yet been submitted to the contest.
+
+- Live app: https://one-thing-now.amplify.app
+- Current article: [submission-article-live.md](submission-article-live.md)

@@ -15,3 +15,5 @@ Contest: https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf7
 Category: #daily-life-enhancement
 
 One Thing Now is a planning aid, not medical advice.
+
+Update for the final description: the live app is https://one-thing-now.amplify.app

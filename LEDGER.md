@@ -44,3 +44,16 @@ Append-only record of decisions and facts for this project.
 | YouTube description | Starts with #AWSAmplifyCompetition | `Library/youtube-description.txt` |
 | Polished article | About 950 words; Audrey's personal "aha" moment left as a marked spot, not invented | `Library/submission-article-polished.md` |
 | Still needed to submit | AWS credentials for the production deploy, YouTube upload of the demo, builder.aws.com sign-in to publish the article, join the hackathon and submit | Contest rules |
+
+## 2026-12-30 (production deployment)
+
+| Item | Value | Source |
+| --- | --- | --- |
+| Live app | https://one-thing-now.amplify.app. This supersedes the earlier entries saying the app was not deployed. | Production deployment 2ll768z2w5, 2026-12-30 22:54 MT |
+| Deployment method | AWS Amplify (Gen 3), app `one-thing-now`, us-east-2, production environment; direct CLI source upload with no Git connection | AWS CLI output |
+| Backend | Ready on the production branch; migration `20261228160000_create_one_thing_now` applied; backend health check returned 200. Amplify reported that its optional local row level security lint did not run because the required local tooling was unavailable. | AWS CLI output |
+| Resource settings | Default app settings with scoped roles; managed default firewall; no additional integrations. The preview environment has no deployment. | App overview |
+| Live checks | Desktop 1440px and phone 390px: page loaded, account form opened, brain dump split into steps, "Make it smaller", "Done" and "Not now" worked, and guest progress persisted after reload. No browser console errors. No horizontal overflow at the default text size. At 390px with extra large text and high contrast, the layout widened to about 426px. Account creation and signed-in saving were not tested in production. | Browser checks, 2026-12-30 |
+| Current article | `Library/submission-article-live.md` | This commit |
+| Final demo video | Narrated version in Audrey's voice, kept outside the repository; video URL still pending upload | Final contest materials |
+| Backend pause during judging | On the free plan, the backend pauses after 7 days without use. Check it before judging starts on January 16, 2027, and keep checking through February 12, 2027. If paused, resume it with `aws amplifygen3 backend resume --app one-thing-now --region us-east-2` and confirm the backend returns to READY. | Amplify skill, backend environments reference |

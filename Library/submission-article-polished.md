@@ -59,3 +59,10 @@ The app is designed to run on the Amplify free Basic plan, which includes hostin
 - Demo video: **[add video URL after upload]**
 
 One Thing Now is a planning aid, not medical advice. Dump it all out, and see only the next small step.
+
+---
+
+## Update: December 30, 2026
+
+- Live app: https://one-thing-now.amplify.app
+- The current version of this article, with the personal "aha" moment and the live app URL, is in [submission-article-live.md](submission-article-live.md). The demo video URL is still pending upload.

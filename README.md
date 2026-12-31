@@ -78,3 +78,9 @@ amplify.jsonc   Amplify app settings
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Live app
+
+Try One Thing Now: https://one-thing-now.amplify.app
+
+Deployed to the production environment of AWS Amplify (Gen 3) in us-east-2 on December 30, 2026. The production backend applied the database migration and is ready.
