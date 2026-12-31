@@ -31,3 +31,7 @@ All notable changes to this project are recorded here.
 ## 2026-12-31 (demo video v3 with presenter)
 
 - Added Library/aws-amplify-demo-audrey-voice-v3.mp4, a punchier cut of the One Thing Now demo. Audrey Evans appears on camera through her own HeyGen digital twin avatar, full-frame for the intro and the ending and in a picture-in-picture frame during the demo. It adds bold high-contrast titles, a music bed with impact hits at each section change, and the same short narration in her voice as the previous version. The ending "Thanks for watching" plays fully, holds for 3 seconds, and then fades out. Earlier videos are unchanged.
+
+## 2026-12-31 (demo video v4)
+
+- Added Library/aws-amplify-demo-audrey-voice-v4.mp4. It keeps the v3 narration, music, timing and captions, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The ending "Thanks for watching" plays in full and stays on screen for about 3 seconds before the fade. Earlier videos are unchanged.
