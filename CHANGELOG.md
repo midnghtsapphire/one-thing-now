@@ -27,3 +27,7 @@ All notable changes to this project are recorded here.
 - Restored visible step numbers in the brain-dump preview, which were missing because its flexible list items don't display native list markers.
 - Made the preview and single-step editors grow and wrap with their text, so numbers and words are fully visible.
 - Added fluid sizing, consistent-width digits and wrapping text, fixing horizontal overflow on phones with large and extra large text. Existing colors and reduced-motion support are preserved.
+
+## 2026-12-31 (demo video v3 with presenter)
+
+- Added Library/aws-amplify-demo-audrey-voice-v3.mp4, a punchier cut of the One Thing Now demo. Audrey Evans appears on camera through her own HeyGen digital twin avatar, full-frame for the intro and the ending and in a picture-in-picture frame during the demo. It adds bold high-contrast titles, a music bed with impact hits at each section change, and the same short narration in her voice as the previous version. The ending "Thanks for watching" plays fully, holds for 3 seconds, and then fades out. Earlier videos are unchanged.

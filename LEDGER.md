@@ -66,3 +66,11 @@ Append-only record of decisions and facts for this project.
 | Findings | At 360, 390 and 412px, preview steps showed no step numbers, and long text or numbers in the single-line preview editor ran past the visible edge. The header title did not wrap, widening the page at 360px with large text and at all three widths with extra large text. The other displayed time estimates and counters were not clipped in the browser checks. | Before-change browser checks |
 | Production deployment | https://one-thing-now.amplify.app, deployment d2sogdk0v7, us-east-2; backend ready; no new migrations | AWS CLI output |
 | Verification | Live checks at 360, 390 and 412px with normal, large and extra large text, each in calm and high-contrast colors, plus extra large text with high contrast and wide spacing. No clipping or horizontal overflow found; lowest measured enabled-text contrast was 8.29:1. Production build, lint and 5 unit tests passed. | Browser and local checks, 2026-12-30 |
+
+## 2026-12-31 08:30 MT - Demo video v3 with presenter
+
+- What: Added Library/aws-amplify-demo-audrey-voice-v3.mp4 (64.27 seconds, 1920x1080).
+- Why: Audrey Evans asked for the contest videos to have more bang and to put her on camera, using her HeyGen avatar.
+- How: Rendered one HeyGen avatar video of her digital twin, lip-synced to the previous version's narration audio, with an energetic gesture setting. No walking look exists among her avatars. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the demo. Added section title cards, a music bed with impact hits at the silent section changes, and kept the previous narration, timing and crossfades unchanged. Extended the ending so the final card holds for 3 seconds after the last word before the fade.
+- Verified: Full decode succeeded. Speech recognition of the final audio matched the script, including "Thanks for watching". The last word ends near 60.4 seconds, the hold lasts about 3 seconds, and the fade follows.
+- Files: Library/aws-amplify-demo-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
