@@ -14,6 +14,8 @@ import {
   type Store,
 } from './lib/store'
 import './App.css'
+import './responsive-numbers.css'
+import StepEditor from './StepEditor'
 
 interface User {
   id: string
@@ -472,10 +474,11 @@ export default function App() {
                 {preview.map((p, i) => (
                   <li key={i}>
                     <label className="sr-only" htmlFor={`preview-${i}`}>Step {i + 1}</label>
-                    <input
+                    <span className="step-number" aria-hidden="true">{i + 1}.</span>
+                    <StepEditor
                       id={`preview-${i}`}
                       value={p.title}
-                      onChange={(e) => setPreview(preview.map((q, j) => (j === i ? { ...q, title: e.target.value } : q)))}
+                      onChange={(title) => setPreview(preview.map((q, j) => (j === i ? { ...q, title } : q)))}
                     />
                     <span className="mins">~{p.minutes} min</span>
                     <button type="button" className="btn ghost" onClick={() => setPreview(preview.filter((_, j) => j !== i))} aria-label={`Remove step ${i + 1}`}>
@@ -499,7 +502,7 @@ export default function App() {
             }}
           >
             <label htmlFor="manual">Or add one step</label>
-            <input id="manual" value={manual} onChange={(e) => setManual(e.target.value)} />
+            <StepEditor id="manual" value={manual} onChange={setManual} />
             <button type="submit" className="btn" disabled={busy || !manual.trim()}>Add</button>
           </form>
         </section>

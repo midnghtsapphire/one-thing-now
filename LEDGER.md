@@ -57,3 +57,12 @@ Append-only record of decisions and facts for this project.
 | Current article | `Library/submission-article-live.md` | This commit |
 | Final demo video | Narrated version in Audrey's voice, kept outside the repository; video URL still pending upload | Final contest materials |
 | Backend pause during judging | On the free plan, the backend pauses after 7 days without use. Check it before judging starts on January 16, 2027, and keep checking through February 12, 2027. If paused, resume it with `aws amplifygen3 backend resume --app one-thing-now --region us-east-2` and confirm the backend returns to READY. | Amplify skill, backend environments reference |
+
+## 2026-12-30 (mobile number readability)
+
+| Item | Value | Source |
+| --- | --- | --- |
+| Reported issue | Numbers cut off when opening the live app on an Android phone | Report at 2026-12-30 23:03 MT |
+| Findings | At 360, 390 and 412px, preview steps showed no step numbers, and long text or numbers in the single-line preview editor ran past the visible edge. The header title did not wrap, widening the page at 360px with large text and at all three widths with extra large text. The other displayed time estimates and counters were not clipped in the browser checks. | Before-change browser checks |
+| Production deployment | https://one-thing-now.amplify.app, deployment d2sogdk0v7, us-east-2; backend ready; no new migrations | AWS CLI output |
+| Verification | Live checks at 360, 390 and 412px with normal, large and extra large text, each in calm and high-contrast colors, plus extra large text with high contrast and wide spacing. No clipping or horizontal overflow found; lowest measured enabled-text contrast was 8.29:1. Production build, lint and 5 unit tests passed. | Browser and local checks, 2026-12-30 |

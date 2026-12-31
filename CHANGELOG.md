@@ -21,3 +21,9 @@ All notable changes to this project are recorded here.
 
 - Deployed the app to AWS Amplify (Gen 3) production in us-east-2 at https://one-thing-now.amplify.app, using direct source upload.
 - Added the live URL to the README and submission documents, and added the current article as `Library/submission-article-live.md`. Earlier drafts are kept as history.
+
+## 2026-12-30 (mobile number readability)
+
+- Restored visible step numbers in the brain-dump preview, which were missing because its flexible list items don't display native list markers.
+- Made the preview and single-step editors grow and wrap with their text, so numbers and words are fully visible.
+- Added fluid sizing, consistent-width digits and wrapping text, fixing horizontal overflow on phones with large and extra large text. Existing colors and reduced-motion support are preserved.

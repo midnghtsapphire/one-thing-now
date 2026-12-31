@@ -1,0 +1,208 @@
+/* Fluid layout: numbers and text wrap instead of being cut off. */
+body,
+#root,
+#root * {
+  font-variant-numeric: tabular-nums;
+}
+
+#root {
+  padding: 1rem clamp(0.75rem, 4vw, 1rem);
+  max-width: 52rem;
+}
+
+#root :where(div, main, section, header, footer, nav, form, fieldset, ol, ul, li, p, h1, h2, h3, span, label, button) {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.top .brand,
+.topnav {
+  flex-wrap: wrap;
+}
+.top .brand img {
+  flex-shrink: 0;
+}
+.top .brand h1 {
+  white-space: normal;
+  font-size: clamp(1.45em, 1.15em + 2vw, 1.8em);
+}
+
+.panel {
+  padding: 1rem clamp(0.75rem, 3vw, 1.25rem);
+}
+.now-card {
+  padding: clamp(0.85rem, 3vw, 1.25rem) clamp(0.75rem, 3vw, 1.5rem);
+}
+.now-card .now-step {
+  font-size: clamp(1.25em, 1em + 1.5vw, 1.7em);
+}
+
+.mins,
+.step-number,
+.progress,
+.notice,
+#next-title,
+#done-title,
+#account {
+  height: auto;
+  overflow: visible;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-overflow: clip;
+}
+.notice {
+  display: block;
+}
+
+.btn {
+  padding-inline: clamp(0.65rem, 2.5vw, 1.1rem);
+  max-width: 100%;
+}
+.btn.big {
+  padding-inline: clamp(0.65rem, 3vw, 1.4rem);
+}
+.actions {
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+.list .title,
+.manual input {
+  flex: 1 1 min(100%, 14rem);
+}
+#account form > *,
+.stack > * {
+  max-width: 100%;
+}
+
+.settings-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+.choice input {
+  flex-shrink: 0;
+}
+
+/* Flex list items don't display native list markers, so steps show their own numbers. */
+.preview ol {
+  list-style: none;
+  padding-left: 0;
+}
+.preview li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+}
+.preview li + li {
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+.preview .step-number {
+  grid-column: 1;
+  grid-row: 1;
+  padding-top: 0.55rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.preview li > .btn {
+  grid-column: 2;
+  grid-row: 3;
+  justify-self: start;
+}
+
+.step-editor {
+  grid-column: 2;
+  grid-row: 1;
+}
+.preview li > .mins {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: start;
+}
+/* On phones the Remove button sits below the time estimate. */
+
+.step-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  flex: 1 1 min(100%, 12rem);
+  min-width: 0;
+  max-width: 100%;
+  width: auto;
+}
+.step-editor::after,
+.step-editor > textarea {
+  grid-area: 1 / 1;
+  box-sizing: border-box;
+  font: inherit;
+  line-height: var(--line);
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  padding: 0.55rem 0.75rem;
+  border: 2px solid var(--border);
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.step-editor::after {
+  content: attr(data-value) " ";
+  visibility: hidden;
+  pointer-events: none;
+}
+.step-editor > textarea {
+  height: 100%;
+  resize: none;
+  overflow: auto;
+}
+textarea#dump {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  field-sizing: content;
+  min-height: 8em;
+}
+
+@media (min-width: 40rem) {
+  .preview li {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+  }
+  .preview .step-number {
+    padding-top: 0;
+  }
+  .preview li > .mins {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .preview li > .btn {
+    grid-column: 4;
+    grid-row: 1;
+  }
+}
+
+:root[data-motion='reduce'] *::after {
+  transition: none !important;
+  animation: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #root *,
+  #root *::after,
+  #root *::before {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Keep the logo beside the title while the title itself wraps. */
+.top .brand {
+  flex-wrap: nowrap;
+  max-width: 100%;
+}
+.top .brand > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
