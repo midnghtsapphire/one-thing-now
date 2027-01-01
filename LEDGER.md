@@ -82,3 +82,11 @@ Append-only record of decisions and facts for this project.
 - How: Generated one HeyGen video of that original photo look, lip-synced to the v3 narration audio in her voice clone. Rebuilt the v3 layout with that presenter, kept the v3 audio track unchanged, and kept the closing card visible for about 3 seconds after the last spoken word before the fade.
 - Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition matched the script, including "Thanks for watching", which ends near 60.4 seconds. The closing card remains visible until about 63.5 seconds, then fades.
 - Files: Library/aws-amplify-demo-audrey-voice-v4.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 20:20 MT - Demo video v5
+
+- What: Added Library/aws-amplify-demo-audrey-voice-v5.mp4 (51.71 seconds, 1920x1080).
+- Why: Audrey Evans approved the HeyGen look "Audrey podcasting - slim, healthy teeth" for the contest videos.
+- How: Generated one HeyGen video of that look on Avatar 6 Pro, lip-synced to the existing narration audio in her voice clone. Rebuilt the v4 layout with that presenter, then shortened each section join to about 0.21 to 0.25 seconds of gap, with 40 ms audio crossfades and short dissolves. Captions and visuals were cut on the same timeline.
+- Verified: Full decode succeeded. Speech recognition matched the script, including "Thanks for watching". The closing card stays visible for more than 3 seconds before the fade.
+- Files: Library/aws-amplify-demo-audrey-voice-v5.mp4, CHANGELOG.md, LEDGER.md.
